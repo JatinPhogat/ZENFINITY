@@ -1,9 +1,7 @@
 import axios from 'axios';
 import type { SnapshotsResponse, SummaryResponse } from '../types/api';
 
-const BASE_URL = import.meta.env.PROD 
-  ? 'https://zenfinity-intern-api-104290304048.europe-west1.run.app'
-  : '';
+const BASE_URL = '';
 
 export const api = axios.create({
   baseURL: BASE_URL,
